@@ -45,7 +45,7 @@ Run `conn3x plan` and you see the droplets it will create and the packages, file
 
 A circuit is a reusable setup for a set of hosts, versioned like any OpenTofu module. Add one `module` block, point it at your hosts, and plan. Each one's page says what it was tested on; most run on Ubuntu 24.04, Debian 13, Fedora 45 and Rocky Linux 10 in CI on every change, and each has its own thread in [Discussions](https://github.com/conn3xorg/conn3x/discussions/categories/circuits).
 
-There are 128 official circuits so far:
+There are 127 official circuits so far:
 
 - **Web and proxies:** [nginx](https://docs.conn3x.org/circuits/nginx), [Apache httpd](https://docs.conn3x.org/circuits/apache), [Caddy](https://docs.conn3x.org/circuits/caddy), [HAProxy](https://docs.conn3x.org/circuits/haproxy), [Traefik](https://docs.conn3x.org/circuits/traefik), [certbot](https://docs.conn3x.org/circuits/certbot), [IIS](https://docs.conn3x.org/circuits/iis)
 - **Databases and caches:** [PostgreSQL](https://docs.conn3x.org/circuits/postgres), [MariaDB](https://docs.conn3x.org/circuits/mariadb), [MySQL](https://docs.conn3x.org/circuits/mysql), [SQL Server](https://docs.conn3x.org/circuits/mssql), [CouchDB](https://docs.conn3x.org/circuits/couchdb), [Valkey](https://docs.conn3x.org/circuits/valkey), [OpenSearch](https://docs.conn3x.org/circuits/opensearch), [SQLite](https://docs.conn3x.org/circuits/sqlite), [Cassandra](https://docs.conn3x.org/circuits/cassandra), [Oracle AI Database Free](https://docs.conn3x.org/circuits/oracle-free), [InfluxDB 3 Core](https://docs.conn3x.org/circuits/influxdb)
